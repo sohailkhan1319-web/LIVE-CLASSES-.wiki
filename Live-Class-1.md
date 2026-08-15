@@ -45,5 +45,20 @@ Ans -   1st will delete the older archive log - rman> delete archivelog until ti
         Ask the storage team to add storage(if no space in allocated)
 
 
+How you can check what is the location of alert log file?
+SQL> v$diag_info
+
+$> find /u01 -name alert*.log
+
+
+How to monitor tablespaces?
+Ans- check the utilisation if its reaching thredsole than (DBA_TABLESPACE_USAGE_METRICS)
+resize the dartafile  
+or add datafile 
+make sure it's not a big file (DBA_TABLESPACES)
+
+How to check datqafiles?
+Ans -  dba_data_files
+
 
 
