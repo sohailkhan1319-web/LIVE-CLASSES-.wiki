@@ -43,6 +43,7 @@ Ans -   1st will delete the older archive log - rman> delete archivelog until ti
         Increase the size db_recovery_file_dest_size
         change the location of archive log file
         Ask the storage team to add storage(if no space in allocated)
+Forcefully delete archivelog - rman> delete noprompt force archivelog until time 'sysdatep-12/24';
 
 
 How you can check what is the location of alert log file?
@@ -59,6 +60,9 @@ make sure it's not a big file (DBA_TABLESPACES)
 
 How to check datqafiles?
 Ans -  dba_data_files
+
+What is the main purpose of flashback?
+Ans- the main purpose of flashback is to create guaranteed restore point.
 
 
 
