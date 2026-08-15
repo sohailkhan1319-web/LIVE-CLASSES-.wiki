@@ -53,7 +53,7 @@ $> find /u01 -name alert*.log
 
 
 How to monitor tablespaces?
-Ans- check the utilisation if its reaching thredsole than (DBA_TABLESPACE_USAGE_METRICS)
+Ans- check the utilisation if its reaching thredsole than (DBA_TABLESPACE_USAGE_METRICS) - dba_objects
 resize the dartafile  
 or add datafile 
 make sure it's not a big file (DBA_TABLESPACES)
@@ -63,6 +63,9 @@ Ans -  dba_data_files
 
 What is the main purpose of flashback?
 Ans- the main purpose of flashback is to create guaranteed restore point.
+
+What is the default undu retention value?
+Ans - 900
 
 
 
