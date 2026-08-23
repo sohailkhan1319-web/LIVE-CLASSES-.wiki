@@ -45,8 +45,7 @@ Oracle Database 19c                                                  19.0.0.0.0
 There are 1 products installed in this Oracle Home.
 
 
-Interim patches (2) :
-
+Interim patches (2) :  and many more details, related to ptches.
 
 
 
